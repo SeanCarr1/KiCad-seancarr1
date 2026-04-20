@@ -1,0 +1,94 @@
+(footprint "LED SMD"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4dcce4f1-7b28-465f-99c3-607906c3825a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LED SMD"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "598d77ab-0042-4811-94d5-f167454c25c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a228abf-9537-4e92-a93a-5320a5c25a33")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0b96426-a83d-4711-84cb-402e27501803")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center -2.2 -2.7)
+		(end 0.3 -2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "69886006-5033-48fb-8920-ac1deeb4c617")
+	)
+	(fp_circle
+		(center -2.2 -2.7)
+		(end 0.8 -2.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "32ca47d9-2a87-4b3c-96cf-d6935eab12eb")
+	)
+	(pad "1" smd roundrect
+		(at 0.300003 -2.026244 90)
+		(size 3 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "b5f81f1b-bbd6-4279-82b5-9785aa3bf7a6")
+	)
+	(pad "2" smd roundrect
+		(at -4.699996 -2.026246 90)
+		(size 3 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "22434853-a563-4fed-afc7-05397f096146")
+	)
+	(embedded_fonts no)
+)
