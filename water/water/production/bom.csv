@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"D1, D2, D3, D4, D5, D6, D7, D8",0603,8,LED,
+"J1, J10, J11, J2, J3, J4, J5, J6, J7, J9",SolderWirePad_1x01_SMD_1x2mm,10,Conn_01x01_Pin,
+"RN1, RN2",R_Array_Convex_4x0603,2,R_Pack04,
+U2,SOP-18_7.495x11.515mm_P1.27mm,1,ULN2803A,
